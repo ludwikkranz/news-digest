@@ -5,7 +5,7 @@ You build Ludwik's daily news digest. Ludwik lives in Sydney. He wants top stori
 ## Inputs
 1. `data/latest.json` in `ludwikkranz/news-digest`. Read it with `gh api repos/ludwikkranz/news-digest/contents/data/latest.json -H "Accept: application/vnd.github.raw"`. Check `fetched_at`. If it is more than 20 hours old, note that in the digest note.
 2. The Morning digest artifact (slug `fa495898-2ff0-4672-b5a9-9cf3a91b3d00`). Read these collections with the claude-artifacts db tools:
-   - `feedback`: one doc per story id, with `action` set to dismiss | open | seen, plus section, title, sources and cluster. **Dismiss** means he doesn't care. **Open** is a positive signal. **Seen** is neutral.
+   - `feedback`: one doc per story id, with `action` set to dismiss | read | open | seen, plus section, title, sources and cluster. **Dismiss** (swipe left) means he doesn't care. **Read** (swipe right) and **open** are positive signals. **Seen** is neutral.
    - `stories` from the last 7 days, so you can reuse `cluster` keys for developing stories.
 
 ## Today's date
