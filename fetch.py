@@ -1,5 +1,5 @@
 """Fetch the digest's RSS/Atom feeds and write data/latest.json plus a dated archive copy."""
-import json, re, html, datetime as dt, pathlib, calendar
+import json, re, html, time, datetime as dt, pathlib, calendar
 import feedparser
 
 ROOT = pathlib.Path(__file__).parent
@@ -25,7 +25,11 @@ def main():
     items, status = [], []
     for f in feeds:
         try:
-            d = feedparser.parse(f["url"], agent=UA)
+            for attempt in range(3):  # hnrss in particular flakes now and then
+                d = feedparser.parse(f["url"], agent=UA)
+                if d.entries or not d.bozo:
+                    break
+                time.sleep(5)
             if d.bozo and not d.entries:
                 raise RuntimeError(str(d.get("bozo_exception", "parse error")))
             n = 0
