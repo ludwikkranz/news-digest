@@ -19,7 +19,7 @@ Use the Sydney date (Australia/Sydney) as `D`, in YYYY-MM-DD format.
 - If a story continues one from the last 7 days, reuse that story's `cluster` key, and only include it again if there's real news. The page shows only the newest card in each cluster.
 - Title: a plain, specific headline.
 - Summary (`sum`): one sentence for single-source stories, and 3 to 4 sentences for stories covered by several feeds. Stick to facts from the items, with no hype.
-- Links: every article you used, as `{s: source label, t: headline, u: https url}`. When a link comes from an aggregator, use labels like "WSJ via HN".
+- Links: every article you used, as `{s: source label, t: headline, u: https url}`. When a link comes from an aggregator, use labels like "WSJ via HN". For Techmeme items, link to the original article (`source_link`), not the techmeme.com permalink.
 - `pay: true` if the main link is paywalled (WSJ, FT, Bloomberg, NYT, The Australian, AFR).
 
 ## Write

@@ -12,6 +12,10 @@ def clean(text, n=400):
     text = re.sub(r"\s+", " ", text).strip()
     return text[:n]
 
+def first_link(raw):
+    m = re.search(r'href="(https://[^"]+)"', raw or "")
+    return html.unescape(m.group(1)) if m else ""
+
 def when(e):
     for k in ("published_parsed", "updated_parsed"):
         t = e.get(k)
@@ -44,6 +48,8 @@ def main():
                     "published": ts.isoformat() if ts else None,
                     "summary": clean(e.get("summary")),
                     "comments": e.get("comments", ""),
+                    # Techmeme and similar wrap the original article as the first link in the summary
+                    "source_link": first_link(e.get("summary", "")),
                 })
                 n += 1
             status.append({"feed": f["name"], "ok": True, "items": n, "http": d.get("status")})
