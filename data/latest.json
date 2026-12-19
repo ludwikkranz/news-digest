@@ -1,10 +1,10 @@
 {
-"fetched_at": "2026-12-19T19:16:02.923988+00:00",
+"fetched_at": "2026-12-19T21:30:09.160721+00:00",
 "status": [
 {
 "feed": "ABC",
 "ok": true,
-"items": 24,
+"items": 25,
 "http": 200
 },
 {
@@ -22,7 +22,7 @@
 {
 "feed": "BBC",
 "ok": true,
-"items": 26,
+"items": 22,
 "http": 200
 },
 {
@@ -70,7 +70,7 @@
 {
 "feed": "HN",
 "ok": true,
-"items": 10,
+"items": 7,
 "http": 200
 },
 {
@@ -93,9 +93,8 @@
 },
 {
 "feed": "HN quantum",
-"ok": true,
-"items": 2,
-"http": 200
+"ok": false,
+"error": "<unknown>:7:2: mismatched tag"
 },
 {
 "feed": "ScienceDaily",
@@ -120,20 +119,40 @@
 {
 "feed": "ABC",
 "section": "au",
-"title": "The developer built apartments, but the people have made a village",
+"title": "These neighbours admit their 'village' might be too much for some",
 "link": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
 "published": "2026-12-19T18:00:00+00:00",
-"summary": "While social isolation is on the rise, neighbours in this apartment complex have created a village.",
+"summary": "While social isolation is on the rise, neighbours in this apartment complex have created a village, allowing for a \"different way of experiencing the world\".",
 "comments": "",
 "source_link": ""
 },
 {
 "feed": "ABC",
 "section": "au",
-"title": "How to prepare for a crisis when cyber attacks clear supermarket shelves",
+"title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
 "link": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
 "published": "2026-12-19T18:00:00+00:00",
 "summary": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "Antisemitism royal commission 'vindicates' fears over online hate",
+"link": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
+"published": "2026-12-19T19:33:35+00:00",
+"summary": "As governments and institutions work to implement the recommendations of the royal commission on antisemitism, a prominent Jewish Australian says safety remains one of his community’s top concerns.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "William Tyrrell mystery reaches a defining moment after 12 years",
+"link": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
+"published": "2026-12-19T19:21:16+00:00",
+"summary": "After 12 long years, this week could finally provide some answers to one of the country's most baffling mysteries: What happened to William Tyrrell?",
 "comments": "",
 "source_link": ""
 },
@@ -150,6 +169,46 @@
 {
 "feed": "ABC",
 "section": "au",
+"title": "Romania blames Russia for Black Sea drone strikes on ships",
+"link": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
+"published": "2026-12-19T18:51:13+00:00",
+"summary": "Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "Chef's New York killing ignites anger in a community long ignored",
+"link": "https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782",
+"published": "2026-12-19T18:45:30+00:00",
+"summary": "Jacky Liang has become a symbol of the violence many Asian Americans have endured in silence for generations, and a flashpoint for the anger of a community long ignored.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "Murder victim gets graveside justice 163 years after cover-up",
+"link": "https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582",
+"published": "2026-12-19T19:35:24+00:00",
+"summary": "A \"terrible injustice\" in the 19th century is finally exposed in a cemetery in central Victoria.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "'End of an era' as suburban David Jones stores begin to empty",
+"link": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
+"published": "2026-12-19T21:13:55+00:00",
+"summary": "While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
 "title": "Royals could visit Australia for Prince William's environmental prize",
 "link": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
 "published": "2026-12-19T13:01:16+00:00",
@@ -160,20 +219,30 @@
 {
 "feed": "ABC",
 "section": "au",
-"title": "As New York mourns a chef, an 'invisible' community rises up",
-"link": "https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782",
-"published": "2026-12-19T18:45:30+00:00",
-"summary": "Jacky Liang has become a symbol of the violence many Asian Americans have endured in silence for generations, and a flashpoint for the anger of a community long ignored.",
+"title": "Matthew Dellavedova's 100-win season earns him a place among the greats",
+"link": "https://www.abc.net.au/news/2026-12-20/matthew-dellavedova-2026-tennis-season-itf-challenger/107496102",
+"published": "2026-12-19T18:43:00+00:00",
+"summary": "Matthew Dellavedova may not be the most famous athlete with his name, but when it comes to work ethic and success, he's in the same league as the all-time greats.",
 "comments": "",
 "source_link": ""
 },
 {
 "feed": "ABC",
 "section": "au",
-"title": "Romania blames Russia for Black Sea drone strikes on ships",
-"link": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
-"published": "2026-12-19T18:51:13+00:00",
-"summary": "Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.",
+"title": "Lab-grown meat finds promise and problems with scaling in Asia",
+"link": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
+"published": "2026-12-19T18:00:00+00:00",
+"summary": "Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "Houthis threaten Red Sea ports after Saudi strikes",
+"link": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
+"published": "2026-12-19T19:28:03+00:00",
+"summary": "Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.",
 "comments": "",
 "source_link": ""
 },
@@ -190,16 +259,6 @@
 {
 "feed": "ABC",
 "section": "au",
-"title": "Lab-grown duck could appear on menus but consumer appetite is uncertain",
-"link": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
-"published": "2026-12-19T18:00:00+00:00",
-"summary": "Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "ABC",
-"section": "au",
 "title": "Head's annual Adelaide ton and Inglis's resilience rescue Australia",
 "link": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-second-test-day-three-analysis/107519868",
 "published": "2026-12-19T08:40:46+00:00",
@@ -210,20 +269,70 @@
 {
 "feed": "ABC",
 "section": "au",
-"title": "Why Matthew Dellavedova had trains on the brain while in a tennis final",
-"link": "https://www.abc.net.au/news/2026-12-20/matthew-dellavedova-2026-tennis-season-itf-challenger/107496102",
-"published": "2026-12-19T18:43:00+00:00",
-"summary": "Matthew Dellavedova may not be the most famous athlete with his name, but when it comes to work ethic and success, he's in the same league as the all-time greats.",
+"title": "Liz Bullen works seven days a week to help others but food charities need support",
+"link": "https://www.abc.net.au/news/2026-12-20/bens-place-food-charity-brings-hope-families-in-need/107518396",
+"published": "2026-12-19T19:12:28+00:00",
+"summary": "Liz Bullen works tirelessly to support people in need with Ben's Place, as food charities face rising demand with fewer donations.",
 "comments": "",
 "source_link": ""
 },
 {
 "feed": "ABC",
 "section": "au",
-"title": "Space sector disappointed by failure to launch Australian astronaut",
-"link": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688",
-"published": "2026-12-19T07:25:07+00:00",
-"summary": "The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.",
+"title": "Parenting, poverty, boredom behind kids roaming the streets at night",
+"link": "https://www.abc.net.au/news/2026-12-20/night-patrol-amoonguna-nt-communities-children-wandering-streets/107344456",
+"published": "2026-12-19T21:04:49+00:00",
+"summary": "When night falls and baking summer temperatures drop to a bearable level in the Indigenous community of Amoonguna, south of Alice Springs, groups of children wander the streets.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'",
+"link": "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978",
+"published": "2026-12-19T21:06:19+00:00",
+"summary": "The three-week closure of Brisbane's Story Bridge has been labelled \"short-sighted\" by a local business owner, while others have raised concerns about having to pay tolls.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "Paramedic told to 'dump' patient at Launceston hospital",
+"link": "https://www.abc.net.au/news/2026-12-20/ambulance-response-times-tasmania-get-worse-paramedic-story/107507362",
+"published": "2026-12-19T20:59:35+00:00",
+"summary": "A paramedic has detailed the \"traumatic experience\" of being told to \"dump\" a patient in the Launceston General Hospital's emergency department and \"run\" without a full handover.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "Diver leaves wine bottles to age offshore in DIY project",
+"link": "https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374",
+"published": "2026-12-19T20:42:04+00:00",
+"summary": "A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "Prosecco recalled after it was wrongly labelled alcohol-free",
+"link": "https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930",
+"published": "2026-12-19T20:16:17+00:00",
+"summary": "The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC",
+"section": "au",
+"title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
+"link": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
+"published": "2026-12-19T20:54:14+00:00",
+"summary": "With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.",
 "comments": "",
 "source_link": ""
 },
@@ -258,102 +367,42 @@
 "source_link": ""
 },
 {
-"feed": "ABC",
+"feed": "SBS",
 "section": "au",
-"title": "Six friends bought a whole apartment block to hack the housing market",
-"link": "https://www.abc.net.au/news/2026-12-19/housing-co-op-friends-apartment-block-co-owners/107489904",
-"published": "2026-12-19T02:00:00+00:00",
-"summary": "Six friends disenchanted with the housing market bought a whole apartment block to hack the system. Five years on, here's how it all panned out.",
+"title": "Romania blames Russia for drone attacks on merchant ships on the Black Sea",
+"link": "https://www.sbs.com.au/news/article/romania-blames-russia-for-drone-attacks-on-merchant-ships-on-the-black-sea/ekfnjt56c",
+"published": "2026-12-19T20:54:59+00:00",
+"summary": "Russia has repeatedly denied targeting NATO states and accused Ukraine of escalating Black Sea tensions.",
 "comments": "",
 "source_link": ""
 },
 {
-"feed": "ABC",
+"feed": "SBS",
 "section": "au",
-"title": "Afghan women finding creative ways to earn a living",
-"link": "https://www.abc.net.au/news/2026-12-19/afghan-women-businesses-defy-taliban-restrictions-take-risks/107510956",
-"published": "2026-12-19T04:06:56+00:00",
-"summary": "Under an increasingly repressive Taliban regime, women are finding creative ways to earn a living.",
+"title": "Prince William expected to visit Australia as Sydney named host of 2027 Earthshot Prize",
+"link": "https://www.sbs.com.au/news/article/prince-william-expected-to-visit-australia-as-sydney-named-host-of-2027-earthshot-prize/axniy22mb",
+"published": "2026-12-19T20:22:47+00:00",
+"summary": "Cate Blanchett, Robert Irwin and Kylie Minogue joined Prince William in a film announcing the news.",
 "comments": "",
 "source_link": ""
 },
 {
-"feed": "ABC",
+"feed": "SBS",
 "section": "au",
-"title": "End of an era as David Jones stores begin to close",
-"link": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
-"published": "2026-12-19T02:41:37+00:00",
-"summary": "David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.",
+"title": "They're losing weight. But there's something they're not telling anyone",
+"link": "https://www.sbs.com.au/news/article/ozempic-shaming-uncomfortable-side-of-weight-loss-drug-boom/20du52uhr",
+"published": "2026-12-19T19:34:07+00:00",
+"summary": "As GLP-1 drugs gain traction, a growing stigma is forcing some users to navigate more than just weight loss.",
 "comments": "",
 "source_link": ""
 },
 {
-"feed": "ABC",
+"feed": "SBS",
 "section": "au",
-"title": "Onshore fuel requirements to be lifted from next year",
-"link": "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866",
-"published": "2026-12-19T02:05:52+00:00",
-"summary": "Onshore fuel requirements for importers and refiners will return to normal in February, and be lifted by two to three days in July, the energy minister has announced, as he expresses confidence fuel will be secure for Christmas.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "ABC",
-"section": "au",
-"title": "After 700 years, UK House of Lords faces the axe",
-"link": "https://www.abc.net.au/news/2026-12-19/pm-andy-burnham-axes-uk-house-of-lords/107520072",
-"published": "2026-12-19T04:37:52+00:00",
-"summary": "If British PM Andy Burnham has his way, the House of Lords, considered either a pillar of parliamentary democracy or a relic of a feudal past, will be replaced by an elected senate by the end of the decade.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "ABC",
-"section": "au",
-"title": "Kmart, Officeworks latest to reveal customer data breach via third party",
-"link": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
-"published": "2026-12-18T22:35:45+00:00",
-"summary": "Retail giants Kmart and Officeworks issue a notice to customers confirming their data has been accessed following cybersecurity breaches at third-party providers.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "ABC",
-"section": "au",
-"title": "Premier defends response to allegations against new Liberal MP, as accuser speaks",
-"link": "https://www.abc.net.au/news/2026-12-19/david-kitchen-liberal-mp-vic-allegations-premier-response/107519704",
-"published": "2026-12-19T05:08:47+00:00",
-"summary": "Newly elected Bayswater MP David Kitchen is on leave while police investigate historical allegations he groomed a teenager, which he denies.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "ABC",
-"section": "au",
-"title": "Two-year-old dies after being struck by bus in Perth",
-"link": "https://www.abc.net.au/news/2026-12-19/toddler-2-dies-after-being-struck-by-pta-bus-baldivis/107519910",
-"published": "2026-12-19T03:40:46+00:00",
-"summary": "The girl's death, and a separate fatal crash in Perth's south-east, take the state's road toll above the highest annual figure for at least 10 years.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "ABC",
-"section": "au",
-"title": "Two die in fiery collision on Victoria's notorious Western Highway",
-"link": "https://www.abc.net.au/news/2026-12-19/fatal-crash-western-highway-near-stawell/107519796",
-"published": "2026-12-19T02:04:12+00:00",
-"summary": "Emergency services were called to the collision at Deep Lead on Saturday morning.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "ABC",
-"section": "au",
-"title": "Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs",
-"link": "https://www.abc.net.au/news/2026-12-19/nba-josh-giddey-bulls-wembanyama-spurs-australian-record/107520248",
-"published": "2026-12-19T05:36:23+00:00",
-"summary": "Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs.",
+"title": "'No joy left in me': The Australians learning to live with Christmas grief",
+"link": "https://www.sbs.com.au/news/article/grief-during-the-holidays-christmas/t8cq7tbpc",
+"published": "2026-12-19T19:33:49+00:00",
+"summary": "The holiday season can bring a surge of grief and the burden of expectations for people who have lost loved ones.",
 "comments": "",
 "source_link": ""
 },
@@ -568,46 +617,6 @@
 "source_link": ""
 },
 {
-"feed": "SBS",
-"section": "au",
-"title": "What is Yotpo? Why Australian companies are naming it in data breach alerts",
-"link": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd",
-"published": "2026-12-17T04:42:00+00:00",
-"summary": "Customers of major Australian retailers have been caught up in a breach involving a company they may never have heard of.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "SBS",
-"section": "au",
-"title": "How QantasLink industrial action could impact your domestic Christmas travel",
-"link": "https://www.sbs.com.au/news/article/how-qantaslink-industrial-action-could-impact-your-domestic-christmas-travel/0znt8ocpu",
-"published": "2026-12-17T03:06:57+00:00",
-"summary": "Some travellers to the east coast and some regional airports could face disruption.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "SBS",
-"section": "au",
-"title": "Four UN peacekeepers killed in Israeli strike in Syria",
-"link": "https://www.sbs.com.au/news/article/four-un-peacekeepers-killed-syria-israel-says-accidental/rmjsr0r89",
-"published": "2026-12-17T03:06:30+00:00",
-"summary": "Expressing \"deep regret\", Israel's new prime minister Gadi Eisenkot has opened an investigation into the strikes.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "SBS",
-"section": "au",
-"title": "Unemployment falls unexpectedly as Australia adds 17,900 jobs",
-"link": "https://www.sbs.com.au/news/article/unemployment-falls-unexpectedly-australia-adds-17900-jobs/ih8z689rf",
-"published": "2026-12-17T02:22:56+00:00",
-"summary": "The increase was driven entirely by part-time employment, ending two months of declines.",
-"comments": "",
-"source_link": ""
-},
-{
 "feed": "Guardian AU",
 "section": "au",
 "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
@@ -760,6 +769,16 @@
 {
 "feed": "BBC",
 "section": "world",
+"title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+"link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19T19:12:38+00:00",
+"summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "BBC",
+"section": "world",
 "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
 "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
 "published": "2026-12-19T15:59:59+00:00",
@@ -774,26 +793,6 @@
 "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
 "published": "2026-12-19T19:07:20+00:00",
 "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "BBC",
-"section": "world",
-"title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-"link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-"published": "2026-12-19T05:13:33+00:00",
-"summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "BBC",
-"section": "world",
-"title": "Sydney to host William's environmental Earthshot Prize in 2027",
-"link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-"published": "2026-12-19T13:01:23+00:00",
-"summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
 "comments": "",
 "source_link": ""
 },
@@ -830,20 +829,30 @@
 {
 "feed": "BBC",
 "section": "world",
-"title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-"link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-"published": "2026-12-18T23:54:54+00:00",
-"summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+"title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+"link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19T20:38:17+00:00",
+"summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
 "comments": "",
 "source_link": ""
 },
 {
 "feed": "BBC",
 "section": "world",
-"title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-"link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-"published": "2026-12-18T19:55:02+00:00",
-"summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+"title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+"link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19T05:13:33+00:00",
+"summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "BBC",
+"section": "world",
+"title": "Sydney to host William's environmental Earthshot Prize in 2027",
+"link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19T13:01:23+00:00",
+"summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
 "comments": "",
 "source_link": ""
 },
@@ -860,50 +869,10 @@
 {
 "feed": "BBC",
 "section": "world",
-"title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-"link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-"published": "2026-12-19T03:33:24+00:00",
-"summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "BBC",
-"section": "world",
 "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
 "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
 "published": "2026-12-19T01:13:58+00:00",
 "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "BBC",
-"section": "world",
-"title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-"link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-"published": "2026-12-19T03:10:23+00:00",
-"summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "BBC",
-"section": "world",
-"title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-"link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-"published": "2026-12-19T00:33:50+00:00",
-"summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "BBC",
-"section": "world",
-"title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-"link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-"published": "2026-12-18T19:57:35+00:00",
-"summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
 "comments": "",
 "source_link": ""
 },
@@ -1000,10 +969,10 @@
 {
 "feed": "BBC",
 "section": "world",
-"title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-"link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-"published": "2026-12-18T02:38:57+00:00",
-"summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+"title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+"link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19T03:33:24+00:00",
+"summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
 "comments": "",
 "source_link": ""
 },
@@ -1110,6 +1079,106 @@
 {
 "feed": "Al Jazeera",
 "section": "world",
+"title": "Three survivors rescued after US boat strike in Pacific",
+"link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+"published": "2026-12-19T21:10:29+00:00",
+"summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
+"title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+"link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+"published": "2026-12-19T20:56:48+00:00",
+"summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
+"title": "Israel imposes sweeping movement restrictions across West Bank",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+"published": "2026-12-19T20:52:16+00:00",
+"summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
+"title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+"link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+"published": "2026-12-19T20:24:59+00:00",
+"summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
+"title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+"link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+"published": "2026-12-19T20:02:06+00:00",
+"summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
+"title": "Spotify Wrapped: How much does it know about you?",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+"published": "2026-12-19T20:00:48+00:00",
+"summary": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
+"title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+"link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+"published": "2026-12-19T19:53:00+00:00",
+"summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
+"title": "Why does London say Wallahi?",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+"published": "2026-12-19T19:52:46+00:00",
+"summary": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
+"title": "Why Nigeria’s battleground state is split ahead of January elections",
+"link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+"published": "2026-12-19T19:33:09+00:00",
+"summary": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
+"title": "Jerusalem’s Latin Patriarch visits Gaza City",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+"published": "2026-12-19T19:28:57+00:00",
+"summary": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "Al Jazeera",
+"section": "world",
 "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
 "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
 "published": "2026-12-19T18:04:30+00:00",
@@ -1200,10 +1269,10 @@
 {
 "feed": "Al Jazeera",
 "section": "world",
-"title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+"title": "Liverpool 2-1 Tottenham Hotspur: Premier League – as it happened",
 "link": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
 "published": "2026-12-19T14:30:00+00:00",
-"summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+"summary": "All the updates as Liverpool provisionally move up to third with a 2-1 win at Anfield over Tottenham Hotspur.",
 "comments": "",
 "source_link": ""
 },
@@ -1254,106 +1323,6 @@
 "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
 "published": "2026-12-19T13:29:43+00:00",
 "summary": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
-"link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-"published": "2026-12-19T13:26:57+00:00",
-"summary": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-"link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-"published": "2026-12-19T13:21:25+00:00",
-"summary": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-"link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
-"published": "2026-12-19T12:58:43+00:00",
-"summary": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-"link": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-"published": "2026-12-19T12:35:33+00:00",
-"summary": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-"link": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-"published": "2026-12-19T12:27:30+00:00",
-"summary": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-"link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-"published": "2026-12-19T12:10:09+00:00",
-"summary": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-"link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-"published": "2026-12-19T11:55:53+00:00",
-"summary": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "Why is the world fighting over AI chips?",
-"link": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-"published": "2026-12-19T11:30:48+00:00",
-"summary": "Governments are stopping shipments of advanced computer chips at borders.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-"link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-"published": "2026-12-19T11:20:58+00:00",
-"summary": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "Al Jazeera",
-"section": "world",
-"title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-"link": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-"published": "2026-12-19T11:17:13+00:00",
-"summary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
 "comments": "",
 "source_link": ""
 },
@@ -1550,6 +1519,16 @@
 {
 "feed": "Guardian World",
 "section": "world",
+"title": "Police and courts crack down on France’s pre-Christmas protests",
+"link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+"published": "2026-12-19T19:19:10+00:00",
+"summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas. Police, who stepped up checks of people and bags notably at large train stations, ",
+"comments": "",
+"source_link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+},
+{
+"feed": "Guardian World",
+"section": "world",
 "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
 "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
 "published": "2026-12-19T18:33:48+00:00",
@@ -1586,16 +1565,6 @@
 "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In ",
 "comments": "",
 "source_link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
-},
-{
-"feed": "Guardian World",
-"section": "world",
-"title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
-"link": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
-"published": "2026-12-18T19:16:22+00:00",
-"summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks to a London rare book dealer nearly 30 years after it was stolen from a Polish reading room. The copy of Copernicus’s De ",
-"comments": "",
-"source_link": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found"
 },
 {
 "feed": "Guardian World",
@@ -1670,6 +1639,26 @@
 {
 "feed": "Guardian World",
 "section": "world",
+"title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+"link": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+"published": "2026-12-19T20:11:49+00:00",
+"summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime minister is facing opposition calls for a “leak inquiry” after anonymous government sources ",
+"comments": "",
+"source_link": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+},
+{
+"feed": "Guardian World",
+"section": "world",
+"title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
+"link": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+"published": "2026-12-19T19:06:48+00:00",
+"summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus An indoor carnival in Glasgow will not reopen this winter after a fairground ride accident left three people hurt, including a 44-year-old woman with life-threatening injuries. A nine-year-old girl and a 21-year-old woman are also in hospital after the incident at the Irn-Bru Carnival on Fri",
+"comments": "",
+"source_link": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+},
+{
+"feed": "Guardian World",
+"section": "world",
 "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
 "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
 "published": "2026-12-19T17:00:41+00:00",
@@ -1696,26 +1685,6 @@
 "summary": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession “ Burnham’s Biggest Cock-up,” screamed the front-page headline of the Sun, one of Britain’s top-selling tabloid newspapers, while spelling out the letters BBC and referencing the latest row embroiling the prime minister over the thorny question o",
 "comments": "",
 "source_link": "https://www.nla-clipshare.com/#/browse/article/print/wordcount/GDN/20261217/01/null/null/1/1"
-},
-{
-"feed": "Guardian World",
-"section": "world",
-"title": "Three die in Derry house fire",
-"link": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
-"published": "2026-12-19T14:48:23+00:00",
-"summary": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the blaze in the early hours of Saturday, six fire engines and more than 30 firefighters attended the scene. Police said three adults had died and two more were being treated in hospital for ",
-"comments": "",
-"source_link": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire"
-},
-{
-"feed": "Guardian World",
-"section": "world",
-"title": "Refugee in Hull filmed being kicked in face launches legal challenge after police shut case",
-"link": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
-"published": "2026-12-19T14:00:39+00:00",
-"summary": "Mustafa Yagoub Bashara was knocked unconscious by a white man in filmed attack Warning: this article contains graphic content that some people may find upsetting A Sudanese refugee who was kicked in the face by a white man and knocked unconscious has vowed to seek justice after police closed an investigation into the assault. Mustafa Yagoub Bashara, 28, a college student and delivery driver, left ",
-"comments": "",
-"source_link": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case"
 },
 {
 "feed": "Guardian World",
@@ -1770,7 +1739,17 @@
 {
 "feed": "ABC Business",
 "section": "mkt",
-"title": "Lab-grown duck could appear on menus but consumer appetite is uncertain",
+"title": "'End of an era' as suburban David Jones stores begin to empty",
+"link": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
+"published": "2026-12-19T21:13:55+00:00",
+"summary": "While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "ABC Business",
+"section": "mkt",
+"title": "Lab-grown meat finds promise and problems with scaling in Asia",
 "link": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
 "published": "2026-12-19T18:00:00+00:00",
 "summary": "Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.",
@@ -1780,7 +1759,7 @@
 {
 "feed": "ABC Business",
 "section": "mkt",
-"title": "How to prepare for a crisis when cyber attacks clear supermarket shelves",
+"title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
 "link": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
 "published": "2026-12-19T18:00:00+00:00",
 "summary": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
@@ -2008,21 +1987,11 @@
 "source_link": ""
 },
 {
-"feed": "ABC Business",
-"section": "mkt",
-"title": "Archaeologist says spread of WA rock art damage much worse than estimated",
-"link": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338",
-"published": "2026-12-17T22:04:18+00:00",
-"summary": "Ken Mulvaney has spent four decades researching the ancient rock art of Murujuga. He says a $30 million government study of the damage by heavy industry got it wrong.",
-"comments": "",
-"source_link": ""
-},
-{
 "feed": "MarketWatch",
 "section": "mkt",
 "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
 "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-"published": "2026-12-19T15:30:00+00:00",
+"published": "2026-12-19T20:30:00+00:00",
 "summary": "“He’s promised to pay me back in full by the end of March.”",
 "comments": "",
 "source_link": ""
@@ -2030,7 +1999,47 @@
 {
 "feed": "MarketWatch",
 "section": "mkt",
-"title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+"title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+"link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+"published": "2026-12-19T20:15:00+00:00",
+"summary": "“I cannot get my head around spending.”",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "MarketWatch",
+"section": "mkt",
+"title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+"link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+"published": "2026-12-19T20:00:00+00:00",
+"summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "MarketWatch",
+"section": "mkt",
+"title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+"link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+"published": "2026-12-19T19:31:00+00:00",
+"summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "MarketWatch",
+"section": "mkt",
+"title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+"link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+"published": "2026-12-19T19:31:00+00:00",
+"summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+"comments": "",
+"source_link": ""
+},
+{
+"feed": "MarketWatch",
+"section": "mkt",
+"title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
 "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
 "published": "2026-12-19T15:13:00+00:00",
 "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
@@ -2044,16 +2053,6 @@
 "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
 "published": "2026-12-19T15:00:00+00:00",
 "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "MarketWatch",
-"section": "mkt",
-"title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-"link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-"published": "2026-12-19T15:00:00+00:00",
-"summary": "“I cannot get my head around spending.”",
 "comments": "",
 "source_link": ""
 },
@@ -2084,36 +2083,6 @@
 "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
 "published": "2026-12-19T14:00:00+00:00",
 "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "MarketWatch",
-"section": "mkt",
-"title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-"link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-"published": "2026-12-19T13:31:00+00:00",
-"summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "MarketWatch",
-"section": "mkt",
-"title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-"link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-"published": "2026-12-19T13:20:00+00:00",
-"summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
-"comments": "",
-"source_link": ""
-},
-{
-"feed": "MarketWatch",
-"section": "mkt",
-"title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-"link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-"published": "2026-12-19T13:00:00+00:00",
-"summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
 "comments": "",
 "source_link": ""
 },
@@ -2246,6 +2215,16 @@
 "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware and household items, later fashion, furniture and almost everything else in between. It has traditionally celebrated Chri",
 "comments": "",
 "source_link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france"
+},
+{
+"feed": "Techmeme",
+"section": "ai",
+"title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+"link": "https://www.techmeme.com/261219/p14#a261219p14",
+"published": "2026-12-19T21:00:50+00:00",
+"summary": "Esther Fung / Wall Street Journal : Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 — They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off deliveries during the holiday rush",
+"comments": "",
+"source_link": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink"
 },
 {
 "feed": "Techmeme",
@@ -2388,14 +2367,14 @@
 "source_link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&smid=url-share"
 },
 {
-"feed": "Techmeme",
+"feed": "HN",
 "section": "ai",
-"title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
-"link": "https://www.techmeme.com/261218/p47#a261218p47",
-"published": "2026-12-19T03:05:01+00:00",
-"summary": "OpenAI : OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time — the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing loss of control risks.",
-"comments": "",
-"source_link": "https://openai.com/index/human-oversight-of-ai-research"
+"title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+"link": "https://news.ycombinator.com/item?id=50968353",
+"published": "2026-12-19T18:29:30+00:00",
+"summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about",
+"comments": "https://news.ycombinator.com/item?id=50968353",
+"source_link": "https://news.ycombinator.com/item?id=50968353"
 },
 {
 "feed": "HN",
@@ -2403,7 +2382,7 @@
 "title": "MIT + NO CLAUDE License (MITNC-1.0)",
 "link": "https://github.com/the-shop/mitnc",
 "published": "2026-12-19T16:14:51+00:00",
-"summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 828 # Comments: 252",
+"summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1344 # Comments: 359",
 "comments": "https://news.ycombinator.com/item?id=50966598",
 "source_link": "https://github.com/the-shop/mitnc"
 },
@@ -2413,19 +2392,9 @@
 "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
 "link": "https://twitter.com/mark_k/status/2134189805395120497",
 "published": "2026-12-19T14:06:24+00:00",
-"summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1123 # Comments: 454",
+"summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1550 # Comments: 605",
 "comments": "https://news.ycombinator.com/item?id=50965083",
-"source_link": "https://twitter.com/mark_k/status/2134189805395120497"
-},
-{
-"feed": "HN",
-"section": "ai",
-"title": "The Wastefulness of Tech",
-"link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-"published": "2026-12-19T13:30:02+00:00",
-"summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 355 # Comments: 230",
-"comments": "https://news.ycombinator.com/item?id=50964784",
-"source_link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"
+"source_link": "https://twitter.com/ylecun/status/2134295429923676256"
 },
 {
 "feed": "HN",
@@ -2440,22 +2409,22 @@
 {
 "feed": "HN",
 "section": "ai",
-"title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-"link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-"published": "2026-12-19T01:31:44+00:00",
-"summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 397 # Comments: 238",
-"comments": "https://news.ycombinator.com/item?id=50960211",
-"source_link": "https://weirdware.io/aurora/cyberpunk-performance.html"
+"title": "Expanding our safeguards on AI research",
+"link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+"published": "2026-12-19T01:45:19+00:00",
+"summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 712 # Comments: 741",
+"comments": "https://news.ycombinator.com/item?id=50960304",
+"source_link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
 },
 {
 "feed": "HN",
 "section": "ai",
-"title": "GTA VI Now Playable at 30 FPS on Linux",
-"link": "https://portwatch-vi.xyz/",
-"published": "2026-12-18T21:47:17+00:00",
-"summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 663 # Comments: 619",
-"comments": "https://news.ycombinator.com/item?id=50957790",
-"source_link": "https://portwatch-vi.xyz/"
+"title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+"link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+"published": "2026-12-19T01:31:44+00:00",
+"summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 413 # Comments: 248",
+"comments": "https://news.ycombinator.com/item?id=50960211",
+"source_link": "https://weirdware.io/aurora/cyberpunk-performance.html"
 },
 {
 "feed": "HN",
@@ -2463,39 +2432,9 @@
 "title": "Muse Glimmer 1.5",
 "link": "https://dev.meta.ai/models/muse-glimmer",
 "published": "2026-12-18T21:24:54+00:00",
-"summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 706 # Comments: 207",
+"summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 733 # Comments: 219",
 "comments": "https://news.ycombinator.com/item?id=50957517",
 "source_link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
-},
-{
-"feed": "HN",
-"section": "ai",
-"title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-"link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-"published": "2026-12-18T20:56:56+00:00",
-"summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 344 # Comments: 127",
-"comments": "https://news.ycombinator.com/item?id=50957204",
-"source_link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
-},
-{
-"feed": "HN",
-"section": "ai",
-"title": "Gemini Helium",
-"link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-"published": "2026-12-18T16:33:12+00:00",
-"summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 798 # Comments: 646",
-"comments": "https://news.ycombinator.com/item?id=50953587",
-"source_link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-},
-{
-"feed": "HN",
-"section": "ai",
-"title": "Anthropic's Rattle Language",
-"link": "https://github.com/anthropics/rattle",
-"published": "2026-12-18T16:15:01+00:00",
-"summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 783 # Comments: 430",
-"comments": "https://news.ycombinator.com/item?id=50953345",
-"source_link": "https://github.com/anthropics/rattle"
 },
 {
 "feed": "Simon Willison",
@@ -2710,22 +2649,12 @@
 {
 "feed": "HN AI",
 "section": "ai",
-"title": "Mitnc – MIT for everyone except Anthropic license",
-"link": "https://github.com/the-shop/mitnc",
-"published": "2026-12-19T16:14:51+00:00",
-"summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 787 # Comments: 239",
-"comments": "https://news.ycombinator.com/item?id=50966598",
-"source_link": "https://github.com/the-shop/mitnc"
-},
-{
-"feed": "HN AI",
-"section": "ai",
 "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
 "link": "https://twitter.com/mark_k/status/2134189805395120497",
 "published": "2026-12-19T14:06:24+00:00",
-"summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1092 # Comments: 437",
+"summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1549 # Comments: 604",
 "comments": "https://news.ycombinator.com/item?id=50965083",
-"source_link": "https://twitter.com/mark_k/status/2134189805395120497"
+"source_link": "https://twitter.com/ylecun/status/2134295429923676256"
 },
 {
 "feed": "HN AI",
@@ -2733,7 +2662,7 @@
 "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
 "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
 "published": "2026-12-19T13:39:22+00:00",
-"summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 283 # Comments: 180",
+"summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 311 # Comments: 199",
 "comments": "https://news.ycombinator.com/item?id=50964854",
 "source_link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
 },
@@ -2743,7 +2672,7 @@
 "title": "Expanding our safeguards on AI research",
 "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
 "published": "2026-12-19T01:45:19+00:00",
-"summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 654 # Comments: 704",
+"summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 712 # Comments: 740",
 "comments": "https://news.ycombinator.com/item?id=50960304",
 "source_link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
 },
@@ -2753,7 +2682,7 @@
 "title": "Three bugs in Anthropic's verified Rattle parser",
 "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
 "published": "2026-12-18T23:17:24+00:00",
-"summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 546 # Comments: 143",
+"summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 552 # Comments: 146",
 "comments": "https://news.ycombinator.com/item?id=50958822",
 "source_link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
 },
@@ -2763,7 +2692,7 @@
 "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
 "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
 "published": "2026-12-18T20:30:37+00:00",
-"summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 155 # Comments: 242",
+"summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 155 # Comments: 248",
 "comments": "https://news.ycombinator.com/item?id=50956920",
 "source_link": "https://twitter.com/NeelNanda5/status/2134011578966216936"
 },
@@ -2773,7 +2702,7 @@
 "title": "Ask HN: What is the point of LICENCE in the AI age?",
 "link": "https://news.ycombinator.com/item?id=50954030",
 "published": "2026-12-18T16:59:32+00:00",
-"summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 186 # Comments: 268",
+"summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 188 # Comments: 268",
 "comments": "https://news.ycombinator.com/item?id=50954030",
 "source_link": "https://news.ycombinator.com/item?id=50954030"
 },
@@ -2783,7 +2712,7 @@
 "title": "Anthropic's Rattle Language",
 "link": "https://github.com/anthropics/rattle",
 "published": "2026-12-18T16:15:01+00:00",
-"summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 779 # Comments: 430",
+"summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 789 # Comments: 436",
 "comments": "https://news.ycombinator.com/item?id=50953345",
 "source_link": "https://github.com/anthropics/rattle"
 },
@@ -2793,7 +2722,7 @@
 "title": "Lies, damned lies, and AI benchmarks",
 "link": "https://hamel.dev/blog/posts/benchmarks/",
 "published": "2026-12-18T08:44:07+00:00",
-"summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 540 # Comments: 189",
+"summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 542 # Comments: 189",
 "comments": "https://news.ycombinator.com/item?id=50948647",
 "source_link": "https://hamel.dev/blog/posts/benchmarks/"
 },
@@ -2803,7 +2732,7 @@
 "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
 "link": "https://github.com/web-casa/divemakeup",
 "published": "2026-12-18T05:30:04+00:00",
-"summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 292 # Comments: 123",
+"summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 293 # Comments: 124",
 "comments": "https://news.ycombinator.com/item?id=50947359",
 "source_link": "https://github.com/web-casa/divemakeup"
 },
@@ -2813,7 +2742,7 @@
 "title": "If AI takes all the jobs, what will people do all day?",
 "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
 "published": "2026-12-17T13:40:46+00:00",
-"summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 179 # Comments: 513",
+"summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 180 # Comments: 514",
 "comments": "https://news.ycombinator.com/item?id=50935626",
 "source_link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day"
 },
@@ -2823,7 +2752,7 @@
 "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
 "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
 "published": "2026-12-17T04:20:49+00:00",
-"summary": "https://www.youtube.com/watch?v=z8LU6oyhloM Comments URL: https://news.ycombinator.com/item?id=50930674 Points: 332 # Comments: 368",
+"summary": "https://www.youtube.com/watch?v=z8LU6oyhloM Comments URL: https://news.ycombinator.com/item?id=50930674 Points: 333 # Comments: 370",
 "comments": "https://news.ycombinator.com/item?id=50930674",
 "source_link": "https://www.youtube.com/watch?v=z8LU6oyhloM"
 },
@@ -2903,9 +2832,49 @@
 "title": "Are radiologists out of a job? I tested 8 AI models to find out",
 "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
 "published": "2026-12-16T11:02:32+00:00",
-"summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 349",
+"summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 350",
 "comments": "https://news.ycombinator.com/item?id=50917761",
 "source_link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+},
+{
+"feed": "HN AI",
+"section": "ai",
+"title": "AI attack tools are making margin calls on tech debt",
+"link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+"published": "2026-12-16T03:26:39+00:00",
+"summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 524 # Comments: 298",
+"comments": "https://news.ycombinator.com/item?id=50914441",
+"source_link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+},
+{
+"feed": "Quantum Computing Report",
+"section": "q",
+"title": "Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats",
+"link": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/",
+"published": "2026-12-19T19:46:39+00:00",
+"summary": "Microsoft has announced a major acceleration of its post-quantum cryptography (PQC) transition timeline, moving its target date for migrating critical products and services to hybrid cryptography from 2029 to the end of 2027. The decision is driven by recent findings from frontier AI labs demonstrating that artificial intelligence can discover novel attacks against the mathematical foundations of ",
+"comments": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/#respond",
+"source_link": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/"
+},
+{
+"feed": "Quantum Computing Report",
+"section": "q",
+"title": "Who’s News: Strategic Appointments at Equal1, NVision, eleQtron, UBC Blusson QMI, QuSecure, and Zapata Quantum",
+"link": "https://quantumcomputingreport.com/whos-news-strategic-appointments-at-equal1-nvision-eleqtron-ubc-blusson-qmi-qusecure-and-zapata-quantum/",
+"published": "2026-12-19T17:22:44+00:00",
+"summary": "Recent strategic appointments in the quantum technology sector include Kelyn Brannon as CFO at Equal1, Dr. Marko Lončar joining NVision's Scientific Advisory Board, and eleQtron establishing its inaugural SAB with prominent quantum researchers. Additionally, UBC Blusson QMI appointed Stewart Fast as Managing Director, while QuSecure named pioneering mathematician Dr. Peter Shor to its Scientific A",
+"comments": "https://quantumcomputingreport.com/whos-news-strategic-appointments-at-equal1-nvision-eleqtron-ubc-blusson-qmi-qusecure-and-zapata-quantum/#respond",
+"source_link": "https://quantumcomputingreport.com/whos-news-strategic-appointments-at-equal1-nvision-eleqtron-ubc-blusson-qmi-qusecure-and-zapata-quantum/"
+},
+{
+"feed": "Quantum Computing Report",
+"section": "q",
+"title": "KPMG and TRENDONE Publish “Quantum Action is now” Financial Services Study Mapping PQC Compliance and Hybrid Pilot Benchmarks",
+"link": "https://quantumcomputingreport.com/kpmg-and-trendone-publish-quantum-action-is-now-financial-services-study-mapping-pqc-compliance-and-hybrid-pilot-benchmarks/",
+"published": "2026-12-19T16:40:59+00:00",
+"summary": "KPMG and TRENDONE’s 2026 study reveals that only 4% of European financial firms have a quantum strategy, despite upcoming EU mandates requiring PQC migration by 2030 and 2035. The report highlights emerging hybrid classical-quantum applications in portfolio optimization and fraud detection, while warning that long-lived financial data is already vulnerable to harvest-now, decrypt-later attacks. Th",
+"comments": "https://quantumcomputingreport.com/kpmg-and-trendone-publish-quantum-action-is-now-financial-services-study-mapping-pqc-compliance-and-hybrid-pilot-benchmarks/#respond",
+"source_link": "https://quantumcomputingreport.com/kpmg-and-trendone-publish-quantum-action-is-now-financial-services-study-mapping-pqc-compliance-and-hybrid-pilot-benchmarks/"
 },
 {
 "feed": "Quantum Computing Report",
@@ -2976,56 +2945,6 @@
 "summary": "Researchers from Alice & Bob and CISPA have released the \"Shor Cuts\" paper, significantly reducing the logical qubits, Toffoli gates, and shots required to factor RSA-2048 using Shor's algorithm. By optimizing classical pre-processing, quantum phase accumulation, and post-processing, the method cuts expected total Toffoli gates by up to 20% or compresses the footprint down to 1,200 logical qubits.",
 "comments": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/#respond",
 "source_link": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/"
-},
-{
-"feed": "Quantum Computing Report",
-"section": "q",
-"title": "Alice & Bob Estimates 6,808 Physical Cat Qubits Can Compute FeMoco-54 Ground-State Energy in Under a Day",
-"link": "https://quantumcomputingreport.com/alice-bob-estimates-6808-physical-cat-qubits-can-compute-femoco-54-ground-state-energy-in-under-a-day/",
-"published": "2026-12-19T14:39:24+00:00",
-"summary": "A joint study by Alice & Bob and academic partners estimates that an LDPC-cat quantum processor can compute the ground-state energy of FeMoco-54 in 23.6 hours using 6,808 physical qubits. This architecture reduces physical qubit requirements by a factor of 15 to 39 compared to traditional surface-code baselines. The findings support Alice & Bob's 2032 roadmap target of 40,000 physical qubits. The ",
-"comments": "https://quantumcomputingreport.com/alice-bob-estimates-6808-physical-cat-qubits-can-compute-femoco-54-ground-state-energy-in-under-a-day/#respond",
-"source_link": "https://quantumcomputingreport.com/alice-bob-estimates-6808-physical-cat-qubits-can-compute-femoco-54-ground-state-energy-in-under-a-day/"
-},
-{
-"feed": "Quantum Computing Report",
-"section": "q",
-"title": "PhiWorks Raises $2 Million Pre-Seed Round to Commercialize Rottnest Quantum Kernel",
-"link": "https://quantumcomputingreport.com/phiworks-raises-2-million-pre-seed-round-to-commercialize-rottnest-quantum-kernel/",
-"published": "2026-12-19T01:36:43+00:00",
-"summary": "PhiWorks, a spin-out from the Centre for Quantum Software and Information at the University of Technology Sydney (UTS), has closed a $2 million USD pre-seed funding round led by Ground State Ventures (formerly QDNL Participations). The company is developing the Rottnest Quantum Kernel, a software stack designed to handle compilation, orchestration, scheduling, and runtime operations for quantum pr",
-"comments": "https://quantumcomputingreport.com/phiworks-raises-2-million-pre-seed-round-to-commercialize-rottnest-quantum-kernel/#respond",
-"source_link": "https://quantumcomputingreport.com/phiworks-raises-2-million-pre-seed-round-to-commercialize-rottnest-quantum-kernel/"
-},
-{
-"feed": "Quantum Computing Report",
-"section": "q",
-"title": "Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum Falcon Chip with Third-Party Control",
-"link": "https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control/",
-"published": "2026-12-19T00:21:22+00:00",
-"summary": "Elevate Quantum and Quantum Machines are establishing an open quantum hardware testbed in Albuquerque, New Mexico, utilizing a 27-qubit IBM Quantum Falcon processor integrated with Quantum Machines control electronics. They will be taking advantage of a new IBM program to make the legacy IBM Quantum Falcon chip available to select organizations to support research, education, and ecosystem growth.",
-"comments": "https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control/#respond",
-"source_link": "https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control/"
-},
-{
-"feed": "HN quantum",
-"section": "q",
-"title": "Gitlab.com now supports post-quantum SSH keys",
-"link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-"published": "2026-12-19T03:32:27+00:00",
-"summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 260 # Comments: 39",
-"comments": "https://news.ycombinator.com/item?id=50961089",
-"source_link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
-},
-{
-"feed": "HN quantum",
-"section": "q",
-"title": "Magnolia, a free post-quantum CA operated in Europe",
-"link": "https://blog.magnolia-ca.eu/hello/",
-"published": "2026-12-17T20:30:57+00:00",
-"summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 543 # Comments: 80",
-"comments": "https://news.ycombinator.com/item?id=50942178",
-"source_link": "https://blog.magnolia-ca.eu/hello/"
 },
 {
 "feed": "The Quantum Insider",
